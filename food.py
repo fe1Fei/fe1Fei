@@ -16,7 +16,8 @@ class Food:
         self.position = (x, y)
         if self.food:
             self.canvas.delete(self.food)
-        self.food = self.canvas.create_rectangle(x, y, x + self.size, y + self.size, fill="red")
+        color = random.choice(["red", "yellow", "blue", "green", "orange", "purple", "pink", "cyan"])
+        self.food = self.canvas.create_rectangle(x, y, x + self.size, y + self.size, fill=color)
 
     def remove(self):
         if self.food:
